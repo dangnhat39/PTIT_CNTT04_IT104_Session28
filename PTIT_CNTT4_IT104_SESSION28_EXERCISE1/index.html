@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bài 1</h1>
+    <script>
+        function calculate(a,b,c) {
+            let result = a+b;
+            c(result)
+        }
+        function callbackCalculate(result) {
+            console.log("Kết quả của phép toán là", result);
+            document.write(`kết quả: ${result}`)
+        }
+        let numberA = +prompt("Nhập số thứ nhất");
+        let numberB = +prompt("Nhập số thứ 2");
+        calculate(numberA, numberB, callbackCalculate)
+    </script>
+</body>
+</html>
